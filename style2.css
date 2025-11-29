@@ -1,0 +1,317 @@
+#isla1{
+    margin-left: 450px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: black;
+    color: aliceblue;
+    width: 200px;
+    text-align: center;
+    margin-top: 0;
+}
+.isla2{
+    background-image: linear-gradient(to left,rgba(0, 225, 255, 0),rgba(173, 177, 230, 0.479)) ,url(https://oup.com.pk/media/catalog/product/cache/04867ea60855462289d5250f5231c9b5/9/7/9780190706494.jpg);
+    height: 240px;
+    width: 180px;
+    background-repeat: no-repeat;
+    background-position: center;
+    border: 5px solid blueviolet;
+    background-size: contain;
+    /* background-clip: border-box; */
+    background-origin: border-box;
+    margin-left: 452px;
+}
+.isla3{
+    background-color: black;
+    color: aliceblue;
+    width: 180px;
+    margin-left: 237px;
+    margin-top: -19px;
+}
+.isla4{
+    background-color: black;
+    color: aliceblue;
+    margin-left: 237px;
+    margin-top: -20px;
+    width: 500px;
+}
+.isla5{
+    background-color: black;
+    color: aliceblue;
+    width: 198px;
+    margin-left: 237px;
+    margin-top: -19px;
+
+}
+.isla6{
+    background-color: black;
+    color: aliceblue;
+    margin-left: 237px;
+    margin-top: -20px;
+    width: 500px;
+}
+.isla7{
+    background-color: black;
+    color: aliceblue;
+    width: 570px;
+    margin-left: 237px;
+    margin-top: -19px;
+}
+.isla8{
+    background-color: black;
+    color: aliceblue;
+    margin-left: 237px;
+    margin-top: -20px;
+    width: 570px;
+}
+.isla9{
+    background-color: black;
+    color: aliceblue;
+    width: 160px;
+    margin-left: 237px;
+    margin-top: -20px;
+}
+iframe{
+    width: 500px;
+    margin-left: 235px;
+    border-radius: 20px;
+    box-shadow: 0px 0px 10px gray;
+}
+#web1{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: #35638f;
+    width: 680px;
+    text-align: center;
+    margin-left: 205px;
+    margin-top: 60px;
+
+}
+img{
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px;
+}
+.web2{
+    height: 140px;
+    margin-left: 205px;
+    float: left;
+    display: flex;
+    gap: 5px;
+    margin-top: -17px;
+}
+.web3{
+    display: block;
+  font-family: 'Times New Roman', Times, serif;
+  line-height: 1.1;
+  margin-top: -16px;
+  
+  
+}
+.web4{
+    margin-top: -14px;
+}
+.web5{
+    background-color: darkmagenta;
+    width: 270px;
+    margin-left: 205px;
+    font-size: 16px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.web6{
+    margin-left: 195px;
+}
+.web7{
+    background-color: purple;
+    width: 280px;
+    margin-left: 205px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.video1{
+    margin: 0;
+    width: 500px;
+    margin-left: 190px;
+
+
+}
+.draw1{
+    text-align: center;
+    background-color: springgreen;
+    width: 200px;
+    margin-left: 434px;
+    margin-top: 70px;
+
+}
+.draw2{
+    background-image: linear-gradient(to right,rgba(173, 230, 192, 0.74),rgba(0, 38, 255, 0.651)), url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRK6e2E3jUff7V1CfbYWo5b0XCS0XmjW8uIGg&s);
+    background-image: radial-gradient(circle);
+    width: 200px;
+    height: 240px;
+    background-repeat: no-repeat;
+    /* background-origin: border-box; */
+    background-clip: border-box;
+    margin-left: 434px;
+    box-shadow: 0px 0px 10px;
+    border-radius: 5px;
+}
+.draw3{
+    background-color: turquoise;
+    width: 130px;
+    margin-left: 238px;
+    margin-top: -18px;
+}
+.draw4{
+    background-color: turquoise;
+    width: 450px;
+    margin-left: 238px;
+    margin-top: -20px;
+}
+.draw5{
+    background-color: turquoise;
+    width: 155px;
+    margin-left: 238px;
+    margin-top: -14px;
+}
+.draw6{
+    background-color: turquoise;
+    width: 450px;
+    margin-left: 238px;
+    margin-top: -22px;
+}
+.draw7{
+    background-color: turquoise;
+    width: 250px;
+    margin-left: 238px;
+    margin-top: -14px;
+}
+.draw8{
+    background-color: turquoise;
+    width: 450px;
+    margin-left: 238px;
+    margin-top: -20px;
+}
+.draw9{
+   background-color: turquoise;
+   width: 160px;
+   margin-left: 238px;
+}
+.p1{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin-left: 223px;
+    background-color: black;
+    color: white;
+    text-align: center;
+    width: 700px;
+}
+.p2{
+    display: flex;
+    align-items:flex-start;
+    gap: 7px;
+}
+.photo{
+    box-shadow: 0px 0px 10px;
+    border-radius: 10px;
+    width: 250px;
+    margin-left: 223px;
+    margin-top: -15px;
+}
+.p3{
+    margin-top: -10px;
+    line-height: 1.5;
+}
+.p4{
+    margin-left: 480px;
+    margin-top: -17px;
+}
+.p6{
+    background-color: black;
+    color: white;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    width: 230px;
+    margin-left: 230px;
+}
+.p7{
+    margin-left: 235px;
+}
+.p9{
+    background-color: black;
+    color: white;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    width: 260px;
+    margin-left: 230px;
+}
+.p10{
+    margin-left: 235px;
+}
+.p12{
+background-color: black;
+color: white;
+font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+width: 240px;
+margin-left: 230px;
+}
+#s1{
+    background-color: darkred;
+    color: white;
+    text-align: center;
+    width: 200px;
+    margin-left: 437px;
+    margin-top: 50px;
+}
+.s2{
+    background-image:linear-gradient(to left ,yellow,red), url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxH4qr_aBF18SWHtBbpBigz3O_v1Nl5WJwtg&s);
+    width: 170px;
+    height: 224px;
+    background-repeat: no-repeat;
+    border: 2px solid;
+    margin-left: 450px;
+}
+img{
+    width: 150px;
+    margin-top: 10px;
+    margin-left: 9px;
+}
+.s3{
+    background-color: darkred;
+    width: 350px;
+    color: white;
+    margin-left: 237px;
+    margin-top: -8px;
+}
+.s4{
+    background-color: darkred;
+    color: white;
+    width: 550px;
+    margin-left: 237px;
+    margin-top: -22px;
+}
+.s5{
+    background-color: darkred;
+    color: white;
+    width: 110px;
+    margin-left: 237px;
+    margin-top: -32px;
+}
+.s6{
+    background-color: darkred;
+    color: white;
+    width: 600px;
+    margin-left: 237px;
+    margin-top: -20px;
+}
+.s7{
+    background-color: darkred;
+    color: white;
+    width: 180px;
+    margin-left: 237px;
+    margin-top: -14px;
+}
+.s8{
+    background-color: darkred;
+    color: white;
+    width: 400px;
+    margin-left: 237px;
+    margin-top: -20px;
+}
+.s9{
+    margin-left: 237px;
+    background-color: darkred;
+    color: white;
+    width: 130px;
+}
